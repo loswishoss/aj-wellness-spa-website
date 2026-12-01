@@ -1,0 +1,453 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AJ Wellness & Spa – Luxury wellness experiences, holistic wellbeing and genuine care.">
+  <title>AJ Wellness & Spa | Luxury Wellness. Genuine Care.</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --green: #10291f;
+      --black: #0f0f0f;
+      --gold: #c9a227;
+      --ivory: #f8f8f6;
+      --sand: #d8c7a1;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: var(--ivory);
+      color: var(--black);
+      line-height: 1.7;
+    }
+
+    h1, h2, h3 {
+      font-family: 'Playfair Display', serif;
+      line-height: 1.2;
+    }
+
+    header {
+      background: var(--green);
+      color: white;
+      padding: 22px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      color: var(--gold);
+      font-family: 'Playfair Display', serif;
+      font-size: 24px;
+      letter-spacing: 2px;
+    }
+
+    .brand small {
+      display: block;
+      color: var(--ivory);
+      font: 10px 'DM Sans', sans-serif;
+      letter-spacing: 4px;
+      margin-top: 3px;
+    }
+
+    nav { display: flex; gap: 22px; flex-wrap: wrap; }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-size: 13px;
+    }
+
+    nav a:hover { color: var(--gold); }
+
+    .hero {
+      min-height: 590px;
+      padding: 100px 8%;
+      display: flex;
+      align-items: center;
+      color: white;
+      background:
+        linear-gradient(90deg, rgba(9,25,18,.94), rgba(9,25,18,.55)),
+        url('https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=2000&q=85')
+        center/cover;
+    }
+
+    .hero-content { max-width: 720px; }
+
+    .eyebrow {
+      color: var(--gold);
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .hero h1 {
+      font-size: clamp(42px, 6vw, 72px);
+      margin: 22px 0;
+    }
+
+    .hero p {
+      font-size: 17px;
+      max-width: 570px;
+      color: #e9e9e3;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 13px 25px;
+      background: var(--gold);
+      color: var(--black);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 13px;
+      letter-spacing: 1px;
+    }
+
+    section { padding: 85px 8%; }
+
+    .section-title {
+      text-align: center;
+      max-width: 750px;
+      margin: 0 auto 45px;
+    }
+
+    .section-title h2 {
+      font-size: clamp(32px, 4vw, 46px);
+      color: var(--green);
+      margin: 12px 0;
+    }
+
+    .section-title p { color: #666; }
+
+    .about {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 55px;
+      align-items: center;
+    }
+
+    .about h2 {
+      color: var(--green);
+      font-size: 39px;
+      margin: 15px 0;
+    }
+
+    .about-image {
+      width: 100%;
+      min-height: 350px;
+      object-fit: cover;
+    }
+
+    .dimensions {
+      background: #edf0e9;
+    }
+
+    .dimension-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+
+    .dimension {
+      background: white;
+      padding: 27px 20px;
+      border-bottom: 3px solid var(--gold);
+    }
+
+    .dimension span {
+      color: var(--gold);
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .dimension h3 {
+      color: var(--green);
+      font-size: 21px;
+      margin: 12px 0;
+    }
+
+    .dimension p { font-size: 13px; color: #666; }
+
+    .services {
+      background: var(--green);
+      color: white;
+    }
+
+    .services .section-title h2 { color: white; }
+    .services .section-title p { color: #ddd; }
+
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .service {
+      padding: 28px;
+      border: 1px solid rgba(201,162,39,.4);
+    }
+
+    .service h3 { color: var(--gold); margin-bottom: 12px; }
+    .service p { color: #ddd; font-size: 14px; }
+
+    .community {
+      text-align: center;
+      background: #f0e9dc;
+    }
+
+    .community h2 {
+      color: var(--green);
+      font-size: 42px;
+      margin: 15px 0;
+    }
+
+    .community p {
+      max-width: 700px;
+      margin: auto;
+    }
+
+    .contact {
+      background: var(--black);
+      color: white;
+      text-align: center;
+    }
+
+    .contact h2 { color: var(--gold); font-size: 40px; margin: 15px 0; }
+    .contact p { color: #ddd; }
+
+    footer {
+      background: var(--green);
+      color: #ddd;
+      padding: 30px 8%;
+      text-align: center;
+      font-size: 12px;
+    }
+
+    @media (max-width: 800px) {
+      .about { grid-template-columns: 1fr; }
+      .dimension-grid { grid-template-columns: repeat(2, 1fr); }
+      .service-grid { grid-template-columns: repeat(2, 1fr); }
+      header { justify-content: center; }
+      nav { justify-content: center; }
+    }
+
+    @media (max-width: 520px) {
+      .hero { min-height: 500px; padding: 70px 7%; }
+      section { padding: 65px 7%; }
+      .dimension-grid, .service-grid { grid-template-columns: 1fr; }
+      nav { gap: 13px; }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="brand">
+    AJ WELLNESS & SPA
+    <small>LUXURY WELLNESS. GENUINE CARE.</small>
+  </div>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#wellness">Wellness</a>
+    <a href="#services">Services</a>
+    <a href="#community">Community</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <div class="eyebrow">A complete wellness experience</div>
+      <h1>A healthier life.<br>A more fulfilled you.</h1>
+      <p>
+        Discover a more complete approach to wellbeing.
+        We care for the body, mind and spirit through
+        professional wellness experiences, education,
+        meaningful connections and genuine compassion.
+      </p>
+      <a href="#about" class="btn">DISCOVER AJ</a>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="about">
+      <div>
+        <div class="eyebrow">Who we are</div>
+        <h2>Wellness is more than the absence of illness.</h2>
+        <p>
+          At AJ Wellness & Spa, we believe every individual
+          deserves the opportunity to live a healthier,
+          happier and more fulfilling life.
+        </p>
+        <br>
+        <p>
+          We are a wellness and lifestyle company committed
+          to nurturing the whole person through luxury
+          wellness services, education, healthy living
+          initiatives and compassionate care.
+        </p>
+        <a href="#wellness" class="btn">EXPLORE OUR PHILOSOPHY</a>
+      </div>
+
+      <img class="about-image"
+        src="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=1000&q=85"
+        alt="Peaceful wellness environment">
+    </div>
+  </section>
+
+  <section class="dimensions" id="wellness">
+    <div class="section-title">
+      <div class="eyebrow">Our philosophy</div>
+      <h2>Eight dimensions. One whole person.</h2>
+      <p>
+        True wellbeing involves interconnected areas of life.
+        Each dimension contributes to the quality of our living.
+      </p>
+    </div>
+
+    <div class="dimension-grid">
+      <article class="dimension">
+        <span>01</span>
+        <h3>Physical Wellness</h3>
+        <p>Caring for the body through movement, rest and healthy living.</p>
+      </article>
+
+      <article class="dimension">
+        <span>02</span>
+        <h3>Emotional Wellness</h3>
+        <p>Understanding emotions and developing healthy ways to express them.</p>
+      </article>
+
+      <article class="dimension">
+        <span>03</span>
+        <h3>Mental & Intellectual Wellness</h3>
+        <p>Nurturing the mind through learning, awareness and mental stimulation.</p>
+      </article>
+
+      <article class="dimension">
+        <span>04</span>
+        <h3>Social Wellness</h3>
+        <p>Building meaningful relationships and a sense of belonging.</p>
+      </article>
+
+      <article class="dimension">
+        <span>05</span>
+        <h3>Spiritual Wellness</h3>
+        <p>Exploring meaning, purpose, values and inner peace.</p>
+      </article>
+
+      <article class="dimension">
+        <span>06</span>
+        <h3>Financial Wellness</h3>
+        <p>Developing financial awareness, stability and healthy money habits.</p>
+      </article>
+
+      <article class="dimension">
+        <span>07</span>
+        <h3>Occupational Wellness</h3>
+        <p>Finding balance, purpose and fulfilment in professional life.</p>
+      </article>
+
+      <article class="dimension">
+        <span>08</span>
+        <h3>Environmental Wellness</h3>
+        <p>Creating healthy, safe and supportive surroundings.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="services" id="services">
+    <div class="section-title">
+      <div class="eyebrow">What we do</div>
+      <h2>Wellness designed around life.</h2>
+      <p>
+        Personalised experiences and programmes that
+        support healthier living at every stage of life.
+      </p>
+    </div>
+
+    <div class="service-grid">
+      <article class="service">
+        <h3>Therapeutic Wellness</h3>
+        <p>Massage experiences, aromatherapy and personalised relaxation services.</p>
+      </article>
+
+      <article class="service">
+        <h3>Home & Hotel Wellness</h3>
+        <p>Convenient, personalised wellness experiences delivered by appointment.</p>
+      </article>
+
+      <article class="service">
+        <h3>Corporate Wellness</h3>
+        <p>Wellness initiatives and programmes for organisations and their people.</p>
+      </article>
+
+      <article class="service">
+        <h3>Healthy Ageing</h3>
+        <p>Promoting dignity, comfort and wellbeing throughout later life.</p>
+      </article>
+
+      <article class="service">
+        <h3>Wellness Education</h3>
+        <p>Knowledge and practical insights that encourage healthier everyday choices.</p>
+      </article>
+
+      <article class="service">
+        <h3>Professional Network</h3>
+        <p>Specialist wellness sessions coordinated through our professional network.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="community" id="community">
+    <div class="eyebrow">Connect. Learn. Share. Thrive.</div>
+    <h2>More than a community.<br>A shared journey towards wellbeing.</h2>
+    <p>
+      The AJ Wellness & Lifestyle Community brings people
+      together to learn, exchange experiences, explore
+      healthy living and build meaningful connections.
+      Our journey begins digitally, with a vision for
+      future gatherings and wider collaboration.
+    </p>
+    <a href="#contact" class="btn">CONNECT WITH AJ</a>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="eyebrow">Let's connect</div>
+    <h2>Your wellbeing matters.</h2>
+    <p>
+      For appointments, corporate enquiries, partnerships
+      and community information, get in touch with AJ.
+    </p>
+    <a href="mailto:concierge@ajwellnessspa.com" class="btn">
+      CONTACT AJ
+    </a>
+  </section>
+</main>
+
+<footer>
+  <p>AJ WELLNESS & SPA</p>
+  <p>Luxury Wellness. Genuine Care.</p>
+  <p>&copy; 2026 AJ Wellness & Spa. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
